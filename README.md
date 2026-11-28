@@ -1,2 +1,2 @@
-travel-now.com.mx --(error probeeedor DNS xpiro)
-accion critical suport admin  sitio puede expirar critical 
+travel-now.com.mx -- (DNS provider error: expired)
+Urgent action required: please contact the site administrator; the site may be about to expire.
